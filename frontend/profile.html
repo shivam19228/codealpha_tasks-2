@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile · LinkUp</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <div id="app-sidebar-root"></div>
+
+    <main class="main-content">
+      <div class="page-container">
+        <section id="profile-header-container" class="card profile-header-card">
+          <div class="spinner"></div>
+        </section>
+
+        <div class="profile-view-bar">
+          <h2 style="font-size:1.05rem;font-weight:700;">Posts</h2>
+          <div class="tabs">
+            <button type="button" class="tab-btn active" data-profile-view="grid">Grid</button>
+            <button type="button" class="tab-btn" data-profile-view="feed">Feed</button>
+          </div>
+        </div>
+
+        <section id="profile-posts-container">
+          <div class="spinner"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Followers / Following Modal -->
+  <div id="follow-list-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="follow-list-title">Followers</h3>
+        <button type="button" class="icon-btn" id="close-follow-modal" aria-label="Close">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="follow-list-body"></div>
+    </div>
+  </div>
+
+  <!-- Single Post Detail Modal (for grid clicks) -->
+  <div id="post-detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title">Post</h3>
+        <button type="button" class="icon-btn" id="close-post-detail-modal" aria-label="Close">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="post-detail-body" style="padding:16px;"></div>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/posts.js"></script>
+  <script src="/js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account · LinkUp</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <main class="auth-wrapper">
+    <div class="auth-container">
+      <section class="auth-showcase">
+        <div class="brand-mark">
+          <span class="brand-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+            </svg>
+          </span>
+          <div>
+            <span class="brand-text">LinkUp</span>
+            <span class="brand-tagline">Connect. Share. Discover.</span>
+          </div>
+        </div>
+        <h1>Join a vibrant visual community.</h1>
+        <p>Create your LinkUp profile in seconds and start sharing photos, ideas, and stories with people around the world.</p>
+
+        <div class="auth-highlights">
+          <div class="auth-highlight-item">
+            <span class="auth-highlight-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <span>Secured with bcrypt &amp; JWT authentication</span>
+          </div>
+          <div class="auth-highlight-item">
+            <span class="auth-highlight-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </span>
+            <span>Personalized Following &amp; Latest feeds</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="auth-card">
+        <div class="auth-card-header">
+          <div class="brand-mark" style="justify-content:center;">
+            <span class="brand-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            </span>
+            <span class="brand-text">LinkUp</span>
+          </div>
+          <h2>Create your account</h2>
+          <p>Connect. Share. Discover.</p>
+        </div>
+
+        <form id="register-form">
+          <div id="auth-alert" class="form-alert error hidden"></div>
+
+          <div class="form-group">
+            <label class="form-label" for="reg-fullname">Full Name</label>
+            <input type="text" id="reg-fullname" class="form-control" placeholder="Alex Morgan" required maxlength="100" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="reg-username">Username</label>
+            <input type="text" id="reg-username" class="form-control" placeholder="alex.morgan" required minlength="3" maxlength="30" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="reg-email">Email</label>
+            <input type="email" id="reg-email" class="form-control" placeholder="alex@example.com" required maxlength="120" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="reg-location">Location (optional)</label>
+            <input type="text" id="reg-location" class="form-control" placeholder="San Francisco, CA" maxlength="100" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="reg-password">Password</label>
+            <div class="password-field">
+              <input type="password" id="reg-password" class="form-control" placeholder="At least 6 characters" required minlength="6" autocomplete="new-password" />
+              <button type="button" class="password-toggle" data-toggle-target="reg-password">Show</button>
+            </div>
+          </div>
+
+          <button type="submit" id="register-submit" class="btn btn-gradient btn-block" style="margin-top: 8px; padding: 12px;">
+            Sign Up
+          </button>
+        </form>
+
+        <div class="auth-switch">
+          Already have an account? <a href="/login.html">Log in</a>
+        </div>
+      </section>
+    </div>
+    <footer class="app-footer">LinkUp &middot; Connect. Share. Discover.</footer>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

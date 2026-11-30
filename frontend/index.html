@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Feed · LinkUp</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <div id="app-sidebar-root"></div>
+
+    <main class="main-content">
+      <div class="feed-layout">
+        <section>
+          <div class="card feed-header-card">
+            <div class="tabs" role="tablist">
+              <button type="button" class="tab-btn active" data-feed-filter="latest">Latest</button>
+              <button type="button" class="tab-btn" data-feed-filter="following">Following</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="feed-new-post-btn">+ New Post</button>
+          </div>
+
+          <div class="card quick-composer">
+            <div id="composer-avatar"></div>
+            <button type="button" class="quick-composer-trigger" id="quick-composer-trigger">
+              Share a photo or thought with your community...
+            </button>
+          </div>
+
+          <div id="feed-posts" class="posts-stack">
+            <div class="spinner"></div>
+          </div>
+        </section>
+
+        <aside class="right-rail">
+          <div class="card rail-card" id="current-user-card"></div>
+          <div class="card rail-card">
+            <div class="rail-header">
+              <span class="rail-title">Suggested for you</span>
+              <a href="/search.html" style="font-size:0.8rem;font-weight:700;color:var(--accent-primary);">See all</a>
+            </div>
+            <div id="suggestions-list">
+              <div class="spinner"></div>
+            </div>
+          </div>
+          <footer class="app-footer" style="margin-top:4px;">LinkUp &middot; Connect. Share. Discover.</footer>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/posts.js"></script>
+  <script src="/js/feed.js"></script>
+</body>
+</html>

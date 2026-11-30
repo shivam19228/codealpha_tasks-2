@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notifications · LinkUp</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <div id="app-sidebar-root"></div>
+
+    <main class="main-content">
+      <div class="page-container" style="max-width:720px;">
+        <div class="page-header">
+          <h1 class="page-title">Notifications</h1>
+          <button type="button" id="mark-all-read-btn" class="btn btn-outline btn-sm">Mark all as read</button>
+        </div>
+
+        <div id="notifications-list" class="card notification-list">
+          <div class="spinner"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/notifications.js"></script>
+</body>
+</html>
